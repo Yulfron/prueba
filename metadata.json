@@ -1,0 +1,6 @@
+{
+  "name": "GimTracker",
+  "description": "Una aplicación integral para entrenadores personales y sus alumnos, con seguimiento de sesiones, calendario de citas y gestión de paquetes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
